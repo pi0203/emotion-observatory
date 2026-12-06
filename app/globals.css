@@ -747,8 +747,11 @@ html, body { transition: background-color .5s ease; }
 .mini-axis.bottom { margin-top: 2px; }
 .mini-axis-row { display: flex; justify-content: space-between; padding-top: 3px; }
 .mini-quick:not(:only-child) .mini-dot { width: 11px; height: 11px; opacity: .5; }
-.mini-label { position: absolute; transform: translate(10px, -50%); white-space: nowrap; color: var(--ink); font: 600 var(--t-aside)/1 var(--font-sans); text-shadow: 0 0 3px var(--card), 0 0 3px var(--card); }
-.mini-label.to-left { transform: translate(calc(-100% - 10px), -50%); }
+.mini-label { --nudge: 0px; position: absolute; transform: translate(10px, calc(-50% + var(--nudge))); white-space: nowrap; color: var(--ink); font: 600 var(--t-aside)/1 var(--font-sans); text-shadow: 0 0 3px var(--card), 0 0 3px var(--card); }
+.mini-label.to-left { transform: translate(calc(-100% - 10px), calc(-50% + var(--nudge))); }
+/* two spots at about the same height (2026-12-04): one label up, one down, 18px apart at least, so the 13px labels never meet */
+.mini-label.nudge-up { --nudge: -9px; }
+.mini-label.nudge-down { --nudge: 9px; }
 .screen > h1 + .mini-pad-wrap, .source-legend + .mini-pad-wrap { margin-top: 20px; }
 
 /* 내 지도 on the records screen (2026-11-05): the pad's shape, every spot on it, a thin line in time order.
@@ -789,4 +792,8 @@ html, body { transition: background-color .5s ease; }
 /* The help sentence at the foot of the closing screens (2026-11-12): small, muted, the numbers bold and dialable. */
 .result-help { margin: 28px 0 0; color: var(--muted); font-size: var(--t-small); line-height: 1.6; text-wrap: pretty; }
 .result-help a { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; text-underline-offset: 3px; white-space: nowrap; }
+/* the helpline numbers and the header's 도움 (2026-12-04): 23 x 20px at 390px, now at least 44 x 44px to press.
+   An invisible area round the word; the text, its size and the line spacing stay as they were. */
+.result-help a, .help-button { position: relative; }
+.result-help a::after, .help-button::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
 .help-line .inline-link { min-height: 44px; color: var(--muted); font-size: var(--t-small); }
