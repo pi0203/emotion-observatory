@@ -17,7 +17,7 @@
 | 3 | 상담·수련 칸 | `enOnly.practitioner.lines[0]` | 이 도구는 성인이 스스로 쓰는 자기관찰 도구입니다. 상담에서 함께 쓰신다면, 내담자가 자기 기기에서 직접 고르고 적게 해 주세요. 기록을 대신 적거나 평가 자료로 쓰도록 만들지 않았습니다. | This is a self-observation tool for adults to use on their own. If you use it in counseling, please have the client choose and write on their own device. It was not made for someone else to fill in entries on the client’s behalf or to be used as assessment material. | 검토 전 |
 | 4 | 상담·수련 칸 | `enOnly.practitioner.lines[1]` | 적은 내용은 이 기기 밖 어디로도 보내지지 않습니다. 기관의 공용 기기에서 썼다면 마친 뒤 「지난 기록」에서 「이 기기의 기록 모두 지우기」를 눌러 주세요. | Nothing written here is sent anywhere off this device. If it was used on a shared device at an institution, please go to “Past entries” afterward and press “Delete all entries on this device.” | 검토 전 |
 | 5 | 상담·수련 칸 | `enOnly.practitioner.lines[2]` | 두 사람 이상이 함께 쓸 때는 한 사람에 기기 하나를 권합니다. 한 화면에서 함께 고르면, 내 느낌보다 옆 사람의 반응에 맞춰 고르게 되기 쉽습니다. | When two or more people use it together, one device per person is recommended. When people choose together on one screen, it is easy to end up choosing based on the other person’s reaction rather than their own feeling. | 검토 전 |
-| 6 | 상담·수련 칸 | `enOnly.practitioner.mailBefore` | 단어 목록, 문장, 안전 안내에서 개선이 필요한 곳이 있으면 (메일 주소) | If the word list, the wording or the safety information needs improving anywhere, please write to (mail address) | 검토 전 |
+| 6 | 상담·수련 칸 | `enOnly.practitioner.mailBefore` | 단어 목록, 문장, 안전 안내에서 개선이 필요한 곳이 있으면 (메일 주소) | If any part of the word list, the wording or the safety information needs improving, please write to (mail address) | 검토 전 |
 | 7 | 상담·수련 칸 | `enOnly.practitioner.mailAfter` | 으로 알려 주세요. 내담자 정보나 사례는 적지 말아 주세요. | . Please do not include client information or case details. | 검토 전 |
 | 8 | 단어 목록 링크 | `enOnly.practitioner.wordsLink` | 단어 목록 보기 → | See the word list (in Korean) → | 검토 전 |
 | 9 | 뇌 지도 줄 | `about.atlasLead` | 몸과 뇌가 감정과 어떻게 이어지는지, 교과서와 연구가 어디까지 말하고 어디서 의견이 갈리는지는 만든 사람의 홈페이지에 따로 모으고 있습니다(작업 중). | Material on how the body and brain relate to emotion, including what textbooks and studies say and where they disagree, is being collected on the maker’s homepage (in Korean, a work in progress). | 검토 전 |
@@ -69,7 +69,7 @@
 | 14 | 위기 카드 | `crisis.emergency` | 몸을 다쳤거나 지금 당장 위험하다면, 또는 누군가 다칠 것 같다면 <b>119</b>(구급)나 <b>112</b>(경찰)에 바로 전화하세요. | If you are physically hurt or in danger right now, or someone may get hurt, call <b>119</b> (ambulance) or <b>112</b> (police) right away. | 검토 전 |
 | 15 | 위기 카드 | `crisis.lifeline109` | 자살예방상담전화 (24시간) | Suicide Prevention Counseling Line (Korea) (24 hours) | 검토 전 |
 | 16 | 위기 카드 | `crisis.mental1577` | 정신건강 위기상담전화 (24시간) | Mental Health Crisis Counseling Line (Korea) (24 hours) | 검토 전 |
-| 17 | 바닥글 | `shell.aiNote` | 화면의 글은 AI(Claude)와 함께 썼고, 만든 사람이 확인합니다. | The text on these screens was written with AI (Claude) and checked by the maker. | 검토 전 |
+| 17 | 바닥글 | `shell.aiNote` | 화면의 글은 AI(Claude)와 함께 썼고, 만든 사람이 확인합니다. | The text on these screens was written with AI (Claude), and the maker checks it. | 검토 전 |
 
 - 14: 지시문 영어는 「If you are hurt」였지만, 2026-10-19 검토에서 「몸을 다쳤거나」를 마음의 상처와 구별하려고 넣은 physically를 그대로 두었다.
 - 15–16: 한국어 이름은 바꾸지 않았다. (24 hours)는 한국어 (24시간)에 맞춰 그대로 두고 그 앞에 (Korea)를 더했다.
@@ -96,7 +96,7 @@
 | 24 | 말투 단추 | `sayIt.polite` | 높여서 | Polite | 검토 전 (화면에 없음) |
 | 25 | 빈 줄 안내 | `sayIt.factPlaceholder` | 있었던 일을 한 줄로. 비워 둬도 돼요. | What happened, in one line. Leaving it empty is fine. | 검토 전 |
 | 26 | 빈 줄 안내 | `sayIt.feelPlaceholder` | 그때 마음에 가까운 말. 비워 둬도 돼요. | A word close to how it felt. Leaving it empty is fine. | 검토 전 |
-| 27 | 빈 줄 안내 | `sayIt.wantPlaceholder` | 바랐던 것이나 중요했던 것. 비워 둬도 돼요. | What you hoped for, or what mattered. Leaving it empty is fine. | 검토 전 |
+| 27 | 빈 줄 안내 | `sayIt.wantPlaceholder` | 바랐던 것이나 중요했던 것. 비워 둬도 돼요. | What I hoped for, or what mattered to me. Leaving it empty is fine. | 검토 전 |
 | 28 | 가져온 곳 | `sayIt.fromRecord` | 기록의 「{name}」에서 | From “{name}” in this entry | 검토 전 |
 | 29 | 가져온 곳 | `sayIt.typed` | 직접 적음 | Written here | 검토 전 |
 | 30 | 말풍선 이름 | `sayIt.saidName` | 이어 본 문장 | Put together | 검토 전 |
@@ -123,3 +123,11 @@
 - 12: 「or they feel heavy」의 they가 days인지 entries인지 헷갈려서 「or the entries feel heavy」로.
 - 18–19: 「You can also skip.」은 무엇을 건너뛰는지 없어서 「You can also skip this step.」으로. 한국어 「건너뛰어도 됩니다」는 이 단계를 건너뛰는 「Skip」 단추를 가리킨다.
 - 33–34: 「Back then」은 오래전 일로 읽히기 쉬워 한국어 「그때」에 가까운 「At the time」으로.
+
+## 2026-12-08 · 야간 정리(검토 전 문장의 문법·용어)
+
+상태는 모두 「검토 전」 그대로다. 위 표의 영어 초안 칸을 바꾼 문장으로 고쳐 두었다. 한국어와 뜻은 같다.
+
+- 6: 「needs improving anywhere」의 anywhere가 문장 끝에 붙어 어색해서 「If any part of the word list, the wording or the safety information needs improving」으로. 한국어 「개선이 필요한 곳이 있으면」의 「곳」을 any part로 옮겼다.
+- 17: 「checked by the maker」는 다 확인을 마친 것으로 읽히는데, 바로 아래에 「Draft, not yet reviewed by the maker.」가 붙어 서로 어긋났다. 한국어 「확인합니다」(지금도 하는 일)에 맞춰 「and the maker checks it」으로. 주장을 낮추는 쪽이다.
+- 27: 줄 이름은 「What I wanted」, 이어 본 문장은 「was what mattered to me」로 모두 I인데 빈 줄 안내만 you였다. 「What I hoped for, or what mattered to me」로 맞췄다.
