@@ -62,7 +62,7 @@ export const enOnly = {
       "Nothing written here is sent anywhere off this device. If it was used on a shared device at an institution, please go to “Past entries” afterward and press “Delete all entries on this device.”",
       "When two or more people use it together, one device per person is recommended. When people choose together on one screen, it is easy to end up choosing based on the other person’s reaction rather than their own feeling.",
     ],
-    mailBefore: "If the word list, the wording or the safety information needs improving anywhere, please write to ",
+    mailBefore: "If any part of the word list, the wording or the safety information needs improving, please write to ",
     mailAfter: ". Please do not include client information or case details.",
     /** The word list page is in Korean only, so the link says so. */
     wordsLink: "See the word list (in Korean) →",
@@ -90,7 +90,7 @@ export const en: Messages = {
     siteNav: "Homepage menu",
     owner: "Eunchan Joe",
     /** DRAFT, not reviewed by the owner (2026-11-17). Listed in docs/EN_REVIEW.md as 검토 전; followed by `enOnly.draftNote` in the footer. */
-    aiNote: "The text on these screens was written with AI (Claude) and checked by the maker.",
+    aiNote: "The text on these screens was written with AI (Claude), and the maker checks it.",
     otherLanguage: "한국어",
     ground: "Background",
     groundNow: "Background: {name}",
@@ -596,7 +596,7 @@ export const en: Messages = {
     want: "What I wanted",
     factPlaceholder: "What happened, in one line. Leaving it empty is fine.",
     feelPlaceholder: "A word close to how it felt. Leaving it empty is fine.",
-    wantPlaceholder: "What you hoped for, or what mattered. Leaving it empty is fine.",
+    wantPlaceholder: "What I hoped for, or what mattered to me. Leaving it empty is fine.",
     fromRecord: "From “{name}” in this entry",
     typed: "Written here",
     saidName: "Put together",

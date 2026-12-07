@@ -101,7 +101,7 @@ describe("the footer's line on how the text was written", () => {
     cleanup();
     render(<EnglishPage />);
     const line = document.querySelector(".site-footer .site-footer-ai")!;
-    expect(line.textContent).toBe("The text on these screens was written with AI (Claude) and checked by the maker.");
+    expect(line.textContent).toBe("The text on these screens was written with AI (Claude), and the maker checks it.");
     expect(line.nextElementSibling!.textContent).toBe(enOnly.draftNote);
   });
 });
