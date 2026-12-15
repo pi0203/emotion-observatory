@@ -168,6 +168,12 @@ describe("settled values (owner's choices, 2026-10-12; light blue moved 2026-11-
     }
   });
 
+  it("writes input placeholders in --muted, not the browser grey (#757575 was 4.32:1 on --card, 3.35:1 in dark; 2026-12-16)", () => {
+    const rule = css.match(/\.text-input::placeholder, \.text-area::placeholder \{([^}]*)\}/)?.[1] ?? "";
+    expect(rule).toMatch(/color: var\(--muted\)/);
+    expect(rule).toMatch(/opacity: 1/);
+  });
+
   it("uses coral in one place only: the line under a selected choice", () => {
     expect(themes.light.dot).toBeUndefined();
     expect(themes.dark.dot).toBeUndefined();
