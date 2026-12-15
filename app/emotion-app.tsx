@@ -1343,11 +1343,22 @@ const delay = (seconds: number) => ({ "--d": `${seconds}s` }) as CSSProperties;
  * as unsure). The rows beside it say the same in words, so it is hidden from
  * screen readers.
  */
+/** Spots closer in height than this (a share of the pad, 200px: 20px) get their labels moved apart. */
+export const LABEL_CLOSE = 0.1;
 function MiniPad({ quick, deep }: { quick?: AffectPoint; deep?: AffectPoint }) {
   const t = useT();
   const spots = ([[quick, "quick"], [deep, "deep"]] as const).filter(([affect]) => hasAffectPoint(affect));
   if (!spots.length) return null;
   const labelled = spots.length > 1;
+  // Two spots at about the same height (2026-12-04): their labels sat on top of each other
+  // (「자세히본 뒤」), and 2단계 says the quick spot may be left where it is, so it happened every time.
+  // The higher spot's label then moves up and the other's down; with the same height the quick one goes up.
+  const close = labelled && Math.abs(quick!.activation! - deep!.activation!) < LABEL_CLOSE;
+  const nudge = (kind: "quick" | "deep") => {
+    if (!close) return "";
+    const deepHigher = deep!.activation! > quick!.activation!;
+    return (kind === "deep") === deepHigher ? " nudge-up" : " nudge-down";
+  };
   return <div className="mini-pad-wrap reveal-step" style={delay(0)} aria-hidden="true">
     <div className="mini-axis top">{t("affectPad.top")}</div>
     <div className="mini-pad">
@@ -1356,7 +1367,7 @@ function MiniPad({ quick, deep }: { quick?: AffectPoint; deep?: AffectPoint }) {
         return <span key={kind} className={`mini-spot mini-${kind}`}>
           <span className="mini-ring" style={at} />
           <span className="mini-dot" style={at} />
-          {labelled && <span className={`mini-label${affect!.valence! > 0.6 ? " to-left" : ""}`} style={at}>{t(kind === "quick" ? "recordDetail.quickAffect" : "recordDetail.deepAffect")}</span>}
+          {labelled && <span className={`mini-label${affect!.valence! > 0.6 ? " to-left" : ""}${nudge(kind)}`} style={at}>{t(kind === "quick" ? "recordDetail.quickAffect" : "recordDetail.deepAffect")}</span>}
         </span>;
       })}
     </div>
