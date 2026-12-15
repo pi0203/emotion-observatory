@@ -507,7 +507,7 @@ export const ko = {
       affectBeforeAfter: "처음 빠른 확인에서는 {quick} 쪽이었고, 조금 더 살펴본 뒤에는 {deep}{~deep|으로/로} 표시했습니다.",
     },
     meaning: {
-      concernOverlap: "고른 표현과 그때 중요했다고 한 것이 모두 ‘{tags}’ 쪽을 가리킵니다. 같은 곳을 두 번 짚은 셈입니다.",
+      concernOverlap: "고른 표현과 그때 중요했다고 한 것이 모두 ‘{tags}’ 쪽을 가리킵니다. 같은 쪽이 두 번 나온 셈입니다.",
       wordsShifted: "빠르게 봤을 때는 {quick}, 자세히 본 뒤에는 {deep}{~deepLast|을/를} 골랐습니다. 같은 순간을 두 번 다르게 표현해본 셈입니다.",
       severalKinds: "{words}처럼 한 갈래로 묶이지 않는 표현을 함께 골랐습니다. 여러 느낌이 같이 있는 경험일 수 있습니다.",
       notHappeningNow: "이 기록은 지금 벌어지고 있는 일이 아니라 {source}에 대한 것이라고 표시했습니다.",
